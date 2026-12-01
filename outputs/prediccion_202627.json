@@ -1,0 +1,44 @@
+{
+  "campana": "2026/2027",
+  "ventana": "oct_nov",
+  "fecha_ejecucion": "2026-12-01",
+  "features_faltantes": [],
+  "promedio_zona_qq_ha": 33.4,
+  "partidos": [
+    {
+      "partido": "General Arenales",
+      "rinde_predicho_qq_ha": 33.6,
+      "promedio_historico_qq_ha": 33.8,
+      "diferencia_pct": -0.7,
+      "tendencia": "NORMAL"
+    },
+    {
+      "partido": "Leandro N. Alem",
+      "rinde_predicho_qq_ha": 33.4,
+      "promedio_historico_qq_ha": 30.9,
+      "diferencia_pct": 8.0,
+      "tendencia": "ARRIBA"
+    },
+    {
+      "partido": "Junín",
+      "rinde_predicho_qq_ha": 33.4,
+      "promedio_historico_qq_ha": 32.4,
+      "diferencia_pct": 3.1,
+      "tendencia": "NORMAL"
+    },
+    {
+      "partido": "Lincoln",
+      "rinde_predicho_qq_ha": 33.0,
+      "promedio_historico_qq_ha": 29.0,
+      "diferencia_pct": 13.8,
+      "tendencia": "ARRIBA"
+    },
+    {
+      "partido": "General Pinto",
+      "rinde_predicho_qq_ha": 33.5,
+      "promedio_historico_qq_ha": 29.4,
+      "diferencia_pct": 13.9,
+      "tendencia": "ARRIBA"
+    }
+  ]
+}

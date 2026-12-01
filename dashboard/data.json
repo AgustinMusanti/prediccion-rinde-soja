@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ultima_actualizacion": "2026-11-09",
+    "ultima_actualizacion": "2026-12-01",
     "modelo": "Random Forest",
     "partidos": [
       "General Arenales",
@@ -2658,7 +2658,50 @@
       "estado": "en_curso",
       "origen": "tiempo_real",
       "resultado_real": null,
-      "cortes": []
+      "cortes": [
+        {
+          "ventana": "oct_nov",
+          "label": "Fin de noviembre",
+          "meses_antes": 5,
+          "fecha_datos": "2026-11-30",
+          "zona": {
+            "estimacion": 33.4,
+            "intervalo": [
+              30.6,
+              35.4
+            ]
+          },
+          "partidos": {
+            "General Arenales": 33.6,
+            "Junín": 33.4,
+            "Leandro N. Alem": 33.4,
+            "Lincoln": 33.0,
+            "General Pinto": 33.5
+          },
+          "partidos_rango": {
+            "General Arenales": [
+              29.8,
+              36.8
+            ],
+            "Junín": [
+              29.6,
+              36.6
+            ],
+            "Leandro N. Alem": [
+              29.6,
+              36.6
+            ],
+            "Lincoln": [
+              29.2,
+              36.2
+            ],
+            "General Pinto": [
+              29.7,
+              36.7
+            ]
+          }
+        }
+      ]
     }
   ],
   "validacion": {
