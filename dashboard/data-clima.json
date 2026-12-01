@@ -1,6 +1,6 @@
 {
  "meta": {
-  "ultima_actualizacion": "2026-11-10",
+  "ultima_actualizacion": "2026-12-01",
   "campana_actual": "2026/27",
   "periodo_datos": "oct",
   "meses_con_datos": [
@@ -12,7 +12,7 @@
  "precipitacion": {
   "mensual": {
    "octubre": {
-    "actual": 81.8,
+    "actual": 87.3,
     "normal": 124.1
    },
    "noviembre": null,
@@ -22,18 +22,18 @@
    "marzo": null
   },
   "acumulado": {
-   "actual": 81.8,
+   "actual": 87.3,
    "normal": 124.1
   },
-  "variacion_pct": -34.1
+  "variacion_pct": -29.7
  },
  "enso": {
-  "trimestre": "JAS",
+  "trimestre": "ASO",
   "anio": 2026,
-  "oni": 2.16,
+  "oni": 2.51,
   "fase": "nino",
-  "fase_confirmada": false,
-  "trimestres_consecutivos": 4,
+  "fase_confirmada": true,
+  "trimestres_consecutivos": 5,
   "rinde_promedio_por_fase": {
    "nino": 34.3,
    "nina": 27.5,
@@ -47,11 +47,6 @@
   "rinde_promedio_general": 31.1,
   "periodo_rindes": "2000/01–2024/25",
   "oni_recientes": [
-   {
-    "trimestre": "DJF",
-    "anio": 2026,
-    "oni": -0.39
-   },
    {
     "trimestre": "JFM",
     "anio": 2026,
@@ -86,6 +81,11 @@
     "trimestre": "JAS",
     "anio": 2026,
     "oni": 2.16
+   },
+   {
+    "trimestre": "ASO",
+    "anio": 2026,
+    "oni": 2.51
    }
   ],
   "lluvia_var_pct_por_fase": {
@@ -96,7 +96,7 @@
  },
  "condiciones": {
   "temperatura_media": {
-   "actual": 15.9,
+   "actual": 14.8,
    "normal": 16.7,
    "unidad": "°C"
   },
@@ -107,12 +107,12 @@
    "unidad": "días"
   },
   "humedad_relativa": {
-   "actual": 64.0,
+   "actual": 74.2,
    "normal": 67.4,
    "unidad": "%"
   },
   "dias_sin_lluvia": {
-   "actual": 23.0,
+   "actual": 22.8,
    "normal": 21.4,
    "umbral_mm": 1.0,
    "unidad": "días"
@@ -130,7 +130,7 @@
    "precipitacion": {
     "mensual": {
      "octubre": {
-      "actual": 81.8,
+      "actual": 87.3,
       "normal": 124.1
      },
      "noviembre": null,
@@ -140,14 +140,14 @@
      "marzo": null
     },
     "acumulado": {
-     "actual": 81.8,
+     "actual": 87.3,
      "normal": 124.1
     },
-    "variacion_pct": -34.1
+    "variacion_pct": -29.7
    },
    "condiciones": {
     "temperatura_media": {
-     "actual": 15.9,
+     "actual": 14.8,
      "normal": 16.7,
      "unidad": "°C"
     },
@@ -158,12 +158,12 @@
      "unidad": "días"
     },
     "humedad_relativa": {
-     "actual": 64.0,
+     "actual": 74.2,
      "normal": 67.4,
      "unidad": "%"
     },
     "dias_sin_lluvia": {
-     "actual": 23.0,
+     "actual": 22.8,
      "normal": 21.4,
      "umbral_mm": 1.0,
      "unidad": "días"
