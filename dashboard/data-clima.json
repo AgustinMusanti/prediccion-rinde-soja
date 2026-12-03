@@ -1,12 +1,13 @@
 {
  "meta": {
-  "ultima_actualizacion": "2026-12-01",
+  "ultima_actualizacion": "2026-12-03",
   "campana_actual": "2026/27",
-  "periodo_datos": "oct",
+  "periodo_datos": "oct-nov",
   "meses_con_datos": [
-   "octubre"
+   "octubre",
+   "noviembre"
   ],
-  "datos_hasta": "2026-10-31",
+  "datos_hasta": "2026-11-30",
   "normal_climatica": "2000-2024"
  },
  "precipitacion": {
@@ -15,17 +16,20 @@
     "actual": 87.3,
     "normal": 124.1
    },
-   "noviembre": null,
+   "noviembre": {
+    "actual": 53.5,
+    "normal": 113.1
+   },
    "diciembre": null,
    "enero": null,
    "febrero": null,
    "marzo": null
   },
   "acumulado": {
-   "actual": 87.3,
-   "normal": 124.1
+   "actual": 140.8,
+   "normal": 237.2
   },
-  "variacion_pct": -29.7
+  "variacion_pct": -40.6
  },
  "enso": {
   "trimestre": "ASO",
@@ -96,24 +100,24 @@
  },
  "condiciones": {
   "temperatura_media": {
-   "actual": 14.8,
-   "normal": 16.7,
+   "actual": 18.6,
+   "normal": 18.4,
    "unidad": "°C"
   },
   "dias_calor_extremo": {
-   "actual": 0.0,
-   "normal": 0.2,
+   "actual": 1.0,
+   "normal": 1.2,
    "umbral": 35.0,
    "unidad": "días"
   },
   "humedad_relativa": {
-   "actual": 74.2,
-   "normal": 67.4,
+   "actual": 63.4,
+   "normal": 65.1,
    "unidad": "%"
   },
   "dias_sin_lluvia": {
-   "actual": 22.8,
-   "normal": 21.4,
+   "actual": 44.4,
+   "normal": 42.3,
    "umbral_mm": 1.0,
    "unidad": "días"
   }
@@ -122,10 +126,11 @@
   "2026/27": {
    "estado": "en_curso",
    "meses_con_datos": [
-    "octubre"
+    "octubre",
+    "noviembre"
    ],
-   "periodo_datos": "oct",
-   "datos_hasta": "2026-10-31",
+   "periodo_datos": "oct-nov",
+   "datos_hasta": "2026-11-30",
    "enso_ond": null,
    "precipitacion": {
     "mensual": {
@@ -133,38 +138,41 @@
       "actual": 87.3,
       "normal": 124.1
      },
-     "noviembre": null,
+     "noviembre": {
+      "actual": 53.5,
+      "normal": 113.1
+     },
      "diciembre": null,
      "enero": null,
      "febrero": null,
      "marzo": null
     },
     "acumulado": {
-     "actual": 87.3,
-     "normal": 124.1
+     "actual": 140.8,
+     "normal": 237.2
     },
-    "variacion_pct": -29.7
+    "variacion_pct": -40.6
    },
    "condiciones": {
     "temperatura_media": {
-     "actual": 14.8,
-     "normal": 16.7,
+     "actual": 18.6,
+     "normal": 18.4,
      "unidad": "°C"
     },
     "dias_calor_extremo": {
-     "actual": 0.0,
-     "normal": 0.2,
+     "actual": 1.0,
+     "normal": 1.2,
      "umbral": 35.0,
      "unidad": "días"
     },
     "humedad_relativa": {
-     "actual": 74.2,
-     "normal": 67.4,
+     "actual": 63.4,
+     "normal": 65.1,
      "unidad": "%"
     },
     "dias_sin_lluvia": {
-     "actual": 22.8,
-     "normal": 21.4,
+     "actual": 44.4,
+     "normal": 42.3,
      "umbral_mm": 1.0,
      "unidad": "días"
     }
